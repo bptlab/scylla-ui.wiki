@@ -1,1 +1,28 @@
+# Documentation
+## User Documentation
 tba
+## Technical Documentation
+This documentation focuses on needs of developers and contributors of this repository. It contains an introduction to this tool's architecture and how the components collaborate with each other.
+### Architecture
+[[https://github.com/bptlab/scylla-ui/blob/master/resources/images/wiki/scylla_ui-architecture.png|alt=architecture]]
+#### AppModule
+#### MenuModule
+This module declares two components. Both, the header bar component and the footer bar component, are considered to be wrapped around content of that tool, e.g. a router-outlet. 
+The header bar component links to this documentation as well as a getting started guide. In addition, the user is invited to join development of scylla-ui!
+Footer bar component is considered to just display static information. Right now, that content needs to be defined. 
+#### LandingModule
+The LandingModule is responsible to provide static data like links to GitHub to our repo and should display what scylla-ui is and how it works.
+In addition, it lets choose the user the files to be analyzed. 
+#### StatisticsModule
+Statistics component is the entrypoint for this module. It contains a sidebar for navigating between different statistics about the whole process, it's instances, activites, it's instances and resources, and it's instances. 
+##### DashboardComponent
+First component to be displayed when evaluating statistics of a process. At the top, it's plotting diagrams of the whole process KPIs like cost and time. At the bottom, there is the process model visualized.
+###### BPMNViewerComponent
+Displays BPMN models using the bpmnjs project. 
+###### MultiInstanceSummaryComponent
+tba 
+### DevOps
+We are using Travis CI for Continious Integration and Codeclimate for static code analysis and test coverage.
+#### Systems Heath
+Values provided by tools mentioned above. All values refer to our master branch.<br>
+[![Build Status](https://travis-ci.org/bptlab/scylla-ui.svg?branch=master)](https://travis-ci.org/bptlab/scylla-ui)[![Maintainability](https://api.codeclimate.com/v1/badges/0ae17f1eb85a228f53dd/maintainability)](https://codeclimate.com/github/bptlab/scylla-ui/maintainability)[![Test Coverage](https://api.codeclimate.com/v1/badges/0ae17f1eb85a228f53dd/test_coverage)](https://codeclimate.com/github/bptlab/scylla-ui/test_coverage)
