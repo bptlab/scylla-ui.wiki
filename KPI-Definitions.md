@@ -17,9 +17,9 @@ In our output, we have several types of time with different definitions. The uni
 
 | Type           | Definition |
 |----------------|------------|
-| duration       | The total amount of time the simulated process took to complete. |
-| waiting time   | The amount of time that resources were enabled but did not begin to work yet. |
-| resources idle | The amount of time that resources were idle. |
+| duration       | The amount of time the task was effectively processed. |
+| waiting time   | The amount of time the task is enabled without being processed. |
+| resources idle | The amount of time the task was paused. |
 
 ### resources
 
