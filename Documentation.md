@@ -13,14 +13,11 @@ The *LandingModule* allows the user to upload the files to be visualised.It is a
 The *FileSelectionComponent* takes care of the styling of the file selection card and redirects to the *StatisticsModule* after uploading both files. This is ensured by the *FileSelectedGuard* than can be found in the *guards* folder.
 ##### FileReaderComponent
 The *FileReaderComponent* allows for files to be uploaded. It stores the uploaded files in the *FileSharingService* and displays the selected file names.
- 
 #### MenuModule
-This module declares two components. Both, the header bar component and the footer bar component, are considered to be wrapped around content of that tool, e.g. a router-outlet. 
-The header bar component links to this documentation as well as a getting started guide. In addition, the user is invited to join development of scylla-ui!
-Footer bar component is considered to just display static information. Right now, that content needs to be defined. 
-
+This module declares the header and the footer that are used in the *LandingComponent*. They are in a separate module to give a layer of abstraction and make them easily reusable in other modules if desired.
 #### StatisticsModule
-Statistics component is the entrypoint for this module. It contains a sidebar for navigating between different statistics about the whole process, it's instances, activites, it's instances and resources, and it's instances. 
+The *StatisticsModule* is the heart of the application. It declares the *StatisticsComponent* as well as components for the visualisation of resources, activities and the overall simulation scenario. Those components are visualised with the help of the components in the diagram folder.
+The statistics component is the entrypoint for this module. It contains a sidebar for navigating between different statistics about the whole process, it's instances, activites, it's instances and resources, and it's instances. 
 ##### DashboardComponent
 First component to be displayed when evaluating statistics of a process. At the top, it's plotting diagrams of the whole process KPIs like cost and time. At the bottom, there is the process model visualized.
 ###### BPMNViewerComponent
