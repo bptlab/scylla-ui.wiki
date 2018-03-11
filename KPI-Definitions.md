@@ -25,7 +25,5 @@ In our output, we have several types of time with different definitions. The uni
 
 | Type           | Definition |
 |----------------|------------|
-| flow time      | The total amount of time the simulated process took to complete. |
-| waiting time   | The amount of time that resources were enabled but did not begin to work yet. |
-| off-time       | The amount of time that resources were idle. |
-| effective time | The total time of the process subtracted by the time that no tasks were processed (flow time - inactive time). |
+| in use      | The amount of time that the resource was working. |
+| available   | The amount of time that the resource was able to work but did not. |
