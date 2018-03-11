@@ -39,6 +39,9 @@ The KPI components define the KPIs used for resources/activities. They describe 
 Displays an overview of the resources/activities. The component does not consider instances and uses the predefined KPIs to allow an appropriate visualisation.
 ###### Detail
 The detail components give more detailed information about the specific resource/activity. It still displays the overall performance in the whole scenario with the help of the KPI component but also takes into consideration the instances and displays their specific values for the defend KPIs.
+#### Services
+### FileSharingService
+The *FileSharingService* makes sure that all components in the application can access the uploaded files. This service was introduced to reduce the amount of Input passings in the application. It is easily extendible, when more files want to be uploaded (e.g. the XES log to also give detailed information about Gateways/Decisions). The FileSharingService also parses the files, to match the object structure defined in the *process.statistics.d.ts*. 
 ### DevOps
 We are using Travis CI for Continious Integration and Codeclimate for static code analysis and test coverage.
 #### Systems Health
