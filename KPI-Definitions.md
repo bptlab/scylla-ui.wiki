@@ -1,1 +1,3 @@
-tba
+* costs: 
+* time:
+* * test
