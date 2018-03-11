@@ -1,18 +1,24 @@
 # Documentation
 ## User Documentation
-To run the application locally clone or download the application. Navigate to the folder an run `ng start`. Now open your browser at `localhost:4200`. To start interacting with the tool check out the [[getting started guide | Getting Started]].
+To run the application locally clone or download the application. Navigate to the folder an run `ng start`. Now open your browser at `localhost:4200`. The application can be tested with the sample provided in the *resources/samples* folder. To start interacting with the tool check out the [[getting started guide | Getting Started]].
 ## Technical Documentation
 This documentation focuses on needs of developers and contributors of this repository. It contains an introduction to this tool's architecture and how the components collaborate with each other.
 ### Architecture
 [[https://github.com/bptlab/scylla-ui/blob/master/resources/images/wiki/scylla_ui-architecture.png|alt=architecture]]
 #### AppModule
+The *AppModule* defines the basic routes for the application and provides the *FileSharingService*. It also declares the 404NotFound component than can be found under *misc/not-found* By default the app routes to the *Landing Module*.
+#### LandingModule
+The *LandingModule* allows the user to upload the files to be visualised.It is also provides static links to our GitHub repo, Scylla, the Getting Started Guide and the KPI Definitions. It declares the *FileSelection* and *FileReader* components.
+#####FileSelectionComponent
+The *FileSelectionComponent* takes care of the styling of the file selection card and redirects to the *StatisticsModule* after uploading both files. This is ensured by the *FileSelectedGuard* than can be found in the *guards* folder.
+#####FileReaderComponent
+The *FileReaderComponent* allows for files to be uploaded. It stores the uploaded files in the *FileSharingService* and displays the selected file names.
+ 
 #### MenuModule
 This module declares two components. Both, the header bar component and the footer bar component, are considered to be wrapped around content of that tool, e.g. a router-outlet. 
 The header bar component links to this documentation as well as a getting started guide. In addition, the user is invited to join development of scylla-ui!
 Footer bar component is considered to just display static information. Right now, that content needs to be defined. 
-#### LandingModule
-The LandingModule is responsible to provide static data like links to GitHub to our repo and should display what scylla-ui is and how it works.
-In addition, it lets choose the user the files to be analyzed. 
+
 #### StatisticsModule
 Statistics component is the entrypoint for this module. It contains a sidebar for navigating between different statistics about the whole process, it's instances, activites, it's instances and resources, and it's instances. 
 ##### DashboardComponent
