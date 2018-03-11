@@ -27,9 +27,16 @@ The *BoxPlotDiagramComponent* uses plotlys boxplot implementation to draw a boxp
 The *PieChartComponent* uses plotlys piechart implementation. It is used for displaying the workload of a resource in the overall simulation.
 ##### SimulationOverviewComponent
 This is the first component to be displayed when evaluating a Scylla output. On top, it shows the KPI's for the processes in the overall simulation, not considering instances. On the bottom, the process model is visualised for reference.
-
-###### MultiInstanceSummaryComponent
-tba 
+##### SimulationKPIComponent
+This component defines the KPI's for a process. It defines the diagrams that can be drawn to visualise important statistics of a project. It is a separate component to make it reusable once needed in other component, for example a detailed view of a process.
+##### Resources and activities
+The resources and activities components are designed the same way, so we'll just take a look at the overall structure.
+###### KPI
+The KPI components define the KPIs used for resources/activities. They describe which diagrams should be drawn. 
+###### Overview
+Displays an overview of the resources/activities. The component does not consider instances and uses the predefined KPIs to allow an appropriate visualisation.
+###### Detail
+The detail components give more detailed information about the specific resource/activity. It still displays the overall performance in the whole scenario with the help of the KPI component but also takes into consideration the instances and displays their specific values for the defend KPIs.
 ### DevOps
 We are using Travis CI for Continious Integration and Codeclimate for static code analysis and test coverage.
 #### Systems Health
