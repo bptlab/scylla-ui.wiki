@@ -25,6 +25,8 @@ The diagrams are drawn with the help of plotly.js and bpmn.js.
 The *BoxPlotDiagramComponent* uses plotlys boxplot implementation to draw a boxplot diagram from the given values. Because the plotly implementation calculates the boxplot values (median, q1, q3...) from the given data array, but we already get the precalculated values from Scylla, we have to consider the median twice in the data array to achieve the right result in the visualisation. The boxplot component does also show the average and total (added up) values of the required KPI.
 ###### PieChart
 The *PieChartComponent* uses plotlys piechart implementation. It is used for displaying the workload of a resource in the overall simulation.
+###### BPMNViewer
+The *BPMNViewerComponent* uses bpmn.js to display a BPMN diagram from a defined .bpmn file. The viewer itself can retrieve that file from the *FileSharingService*.
 ##### SimulationOverviewComponent
 This is the first component to be displayed when evaluating a Scylla output. On top, it shows the KPI's for the processes in the overall simulation, not considering instances. On the bottom, the process model is visualised for reference.
 ##### SimulationKPIComponent
