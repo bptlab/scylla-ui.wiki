@@ -1,7 +1,5 @@
-Welcome to the Scylla-UI Wiki!
-
 To get started please simulate your processes with our simulation tool Scylla.
-Scylla produces several output files. To use the Scylla-UI you need the generated .xml file and the BPMN model used for the simulation.
+Scylla produces several output files. To use the Scylla-UI you need the generated .xml file and the BPMN model used for the simulation. You can find those in the samples folder of your Scylla application.
 * Upload the BPMN model and the XML file to Scylla-UI
 
 (be careful to upload matching files, otherwise some features might not work)
