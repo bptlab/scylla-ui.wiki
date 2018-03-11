@@ -1,6 +1,6 @@
 # Documentation
 ## User Documentation
-To run the application locally clone or download the application. Navigate to the folder an run `ng start`. Now open your browser at `localhost:4200`. The application can be tested with the sample provided in the *resources/samples* folder. To start interacting with the tool check out the [[getting started guide | Getting Started]].
+To run the application locally clone or download the application. Navigate to the folder an run `ng serve`. Now open your browser at `localhost:4200`. The application can be tested with the sample provided in the *resources/samples* folder. To start interacting with the tool check out the [[getting started guide | Getting Started]].
 ## Technical Documentation
 This documentation focuses on needs of developers and contributors of this repository. It contains an introduction to this tool's architecture and how the components collaborate with each other.
 ### Architecture
