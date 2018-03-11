@@ -17,9 +17,9 @@ The *FileReaderComponent* allows for files to be uploaded. It stores the uploade
 This module declares the header and the footer that are used in the *LandingComponent*. They are in a separate module to give a layer of abstraction and make them easily reusable in other modules if desired.
 #### StatisticsModule
 The *StatisticsModule* is the heart of the application. It declares the *StatisticsComponent* as well as components for the visualisation of resources, activities and the overall simulation scenario. Those components are visualised with the help of the components in the diagram folder.
-#####StatisticsComponent
+##### StatisticsComponent
 The *StatisticsComponent* is the entrypoint for this module. It contains a sidebar for navigating between resources, activities and new files to upload.
-#####Diagrams
+##### Diagrams
 The diagrams are drawn with the help of plotly.js and bpmn.js.
 ###### BoxPlotDiagram
 The *BoxPlotDiagramComponent* uses plotlys boxplot implementation to draw a boxplot diagram from the given values. Because the plotly implementation calculates the boxplot values (median, q1, q3...) from the given data array, but we already get the precalculated values from Scylla, we have to consider the median twice in the data array to achieve the right result in the visualisation. The boxplot component does also show the average and total (added up) values of the required KPI.
