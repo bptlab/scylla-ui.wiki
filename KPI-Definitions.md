@@ -7,7 +7,7 @@ In our output, we have several types of time with different definitions. The uni
 ### process
 
 | Type           | Definition |
-|----------------|------------|
+|----------------|-----------:|
 | flow time      | The total amount of time the simulated process took to complete. |
 | waiting time   | The amount of time that resources were enabled but did not begin to work yet. |
 | off-time       | The amount of time that resources were idle. |
