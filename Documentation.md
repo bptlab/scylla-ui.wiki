@@ -9,9 +9,9 @@ This documentation focuses on needs of developers and contributors of this repos
 The *AppModule* defines the basic routes for the application and provides the *FileSharingService*. It also declares the 404NotFound component than can be found under *misc/not-found* By default the app routes to the *Landing Module*.
 #### LandingModule
 The *LandingModule* allows the user to upload the files to be visualised.It is also provides static links to our GitHub repo, Scylla, the Getting Started Guide and the KPI Definitions. It declares the *FileSelection* and *FileReader* components.
-#####FileSelectionComponent
+##### FileSelectionComponent
 The *FileSelectionComponent* takes care of the styling of the file selection card and redirects to the *StatisticsModule* after uploading both files. This is ensured by the *FileSelectedGuard* than can be found in the *guards* folder.
-#####FileReaderComponent
+##### FileReaderComponent
 The *FileReaderComponent* allows for files to be uploaded. It stores the uploaded files in the *FileSharingService* and displays the selected file names.
  
 #### MenuModule
