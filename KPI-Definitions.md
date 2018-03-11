@@ -1,10 +1,10 @@
-# costs
+## costs
 Definition: The relative expense of the simulated process, activity or resource. Per default without unit, but can be used to compare simulations.
 
-# time
+## time
 In our output, we have several types of time with different definitions. The unit for the time values are all determined by the given reference unit (in the configuration).
 
-## process
+### process
 
 | Type           | Definition |
 |----------------|------------|
