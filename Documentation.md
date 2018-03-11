@@ -17,16 +17,22 @@ The *FileReaderComponent* allows for files to be uploaded. It stores the uploade
 This module declares the header and the footer that are used in the *LandingComponent*. They are in a separate module to give a layer of abstraction and make them easily reusable in other modules if desired.
 #### StatisticsModule
 The *StatisticsModule* is the heart of the application. It declares the *StatisticsComponent* as well as components for the visualisation of resources, activities and the overall simulation scenario. Those components are visualised with the help of the components in the diagram folder.
-The statistics component is the entrypoint for this module. It contains a sidebar for navigating between different statistics about the whole process, it's instances, activites, it's instances and resources, and it's instances. 
-##### DashboardComponent
-First component to be displayed when evaluating statistics of a process. At the top, it's plotting diagrams of the whole process KPIs like cost and time. At the bottom, there is the process model visualized.
-###### BPMNViewerComponent
-Displays BPMN models using the bpmnjs project. 
+#####StatisticsComponent
+The *StatisticsComponent* is the entrypoint for this module. It contains a sidebar for navigating between resources, activities and new files to upload.
+#####Diagrams
+The diagrams are drawn with the help of plotly.js and bpmn.js.
+###### BoxPlotDiagram
+The *BoxPlotDiagramComponent* uses plotlys boxplot implementation to draw a boxplot diagram from the given values. Because the plotly implementation calculates the boxplot values (median, q1, q3...) from the given data array, but we already get the precalculated values from Scylla, we have to consider the median twice in the data array to achieve the right result in the visualisation. The boxplot component does also show the average and total (added up) values of the required KPI.
+###### PieChart
+The *PieChartComponent* uses plotlys piechart implementation. It is used for displaying the workload of a resource in the overall simulation.
+##### SimulationOverviewComponent
+This is the first component to be displayed when evaluating a Scylla output. On top, it shows the KPI's for the processes in the overall simulation, not considering instances. On the bottom, the process model is visualised for reference.
+
 ###### MultiInstanceSummaryComponent
 tba 
 ### DevOps
 We are using Travis CI for Continious Integration and Codeclimate for static code analysis and test coverage.
-#### Systems Heath
+#### Systems Health
 Values provided by tools mentioned above. All values refer to our master branch.<br>
 [![Build Status](https://travis-ci.org/bptlab/scylla-ui.svg?branch=master)](https://travis-ci.org/bptlab/scylla-ui)[![Maintainability](https://api.codeclimate.com/v1/badges/0ae17f1eb85a228f53dd/maintainability)](https://codeclimate.com/github/bptlab/scylla-ui/maintainability)[![Test Coverage](https://api.codeclimate.com/v1/badges/0ae17f1eb85a228f53dd/test_coverage)](https://codeclimate.com/github/bptlab/scylla-ui/test_coverage)
 ## Improvements
